@@ -1,0 +1,21 @@
+id,name,scientificName,plantType,leafType,flowerType,fruitType,habitat
+1,Angsana,Pterocarpus indicus,Tree,Compound,Yellow,Pod,Urban
+2,Golden Shower,Cassia fistula,Tree,Compound,Yellow,Pod,Garden
+3,Hibiscus,Hibiscus rosa-sinensis,Shrub,Simple,Red,Capsule,Garden
+4,Mango,Mangifera indica,Tree,Simple,White,Fleshy,Urban
+5,Coconut,Cocos nucifera,Palm,Narrow,White,Fleshy,Coastal
+6,Nipa Palm,Nypa fruticans,Palm,Narrow,None,Nut,Wetland
+7,Bird's Nest Fern,Asplenium nidus,Fern,Simple,None,None,Forest
+8,Rose,Rosa spp.,Shrub,Compound,Pink,Capsule,Garden
+9,Bougainvillea,Bougainvillea spp.,Shrub,Simple,Purple,Capsule,Urban
+10,Morning Glory,Ipomoea purpurea,Climber,Heart,Purple,Capsule,Garden
+11,Rubber Tree,Hevea brasiliensis,Tree,Compound,White,Capsule,Forest
+12,Banana,Musa acuminata,Herb,Oval,White,Berry,Garden
+13,Papaya,Carica papaya,Herb,Heart,White,Berry,Urban
+14,Pine,Pinus spp.,Tree,Needle,None,Nut,Forest
+15,Water Lily,Nymphaea spp.,Herb,Oval,Pink,Capsule,Wetland
+16,Mangrove,Rhizophora apiculata,Tree,Oval,White,Capsule,Coastal
+17,Sunflower,Helianthus annuus,Herb,Heart,Yellow,Nut,Garden
+18,Pea Plant,Pisum sativum,Climber,Compound,White,Pod,Garden
+19,Jasmine,Jasminum sambac,Shrub,Oval,White,Berry,Garden
+20,Yellow Flame,Peltophorum pterocarpum,Tree,Compound,Yellow,Pod,Urban
